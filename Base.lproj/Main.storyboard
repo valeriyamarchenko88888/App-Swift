@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="0wy-5f-U98">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Дни рождения-->
+        <scene sceneID="R2J-Hr-GPj">
+            <objects>
+                <tableViewController title="Дни рождения" id="KNw-IY-QBY" customClass="BirthdaysTableViewController" customModule="Birthdays" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" id="qrG-ra-b1O">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <prototypes>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="birthdayCellIdentifier" textLabel="QB0-Ti-C3N" detailTextLabel="lEe-Xe-ugQ" style="IBUITableViewCellStyleSubtitle" id="qI4-29-kIV">
+                                <rect key="frame" x="0.0" y="50" width="393" height="43.666667938232422"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="qI4-29-kIV" id="SEN-wU-BcR">
+                                    <rect key="frame" x="0.0" y="0.0" width="393" height="43.666667938232422"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="QB0-Ti-C3N">
+                                            <rect key="frame" x="20" y="6.0000000000000009" width="25" height="14.333333333333334"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="0.0"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Subtitle" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="lEe-Xe-ugQ">
+                                            <rect key="frame" x="19.999999999999996" y="22.333333333333336" width="43.666666666666664" height="14.333333333333334"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="0.0"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                    </subviews>
+                                </tableViewCellContentView>
+                            </tableViewCell>
+                        </prototypes>
+                        <connections>
+                            <outlet property="dataSource" destination="KNw-IY-QBY" id="qp0-3o-y9h"/>
+                            <outlet property="delegate" destination="KNw-IY-QBY" id="yVC-6I-cvE"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" title="Дни рождения" id="9aS-p5-syj">
+                        <barButtonItem key="rightBarButtonItem" systemItem="add" id="8d5-P2-Cfq">
+                            <connections>
+                                <segue destination="R2y-rM-Uwt" kind="presentation" id="FnV-EE-tci"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="4D0-YU-TiX" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-194.6564885496183" y="3.5211267605633805"/>
+        </scene>
+        <!--AddBirthday-->
+        <scene sceneID="4nF-3P-nQe">
+            <objects>
+                <viewController title="AddBirthday" id="FZU-rk-AOz" customClass="AddBirthdayViewController" customModule="Birthdays" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Fay-qP-hee">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="842"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="Add birthday" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GZV-Oa-dUe">
+                                <rect key="frame" x="147" y="56" width="98" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="First Name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="myF-qJ-XdB">
+                                <rect key="frame" x="47" y="121" width="83" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="M81-x4-PCO">
+                                <rect key="frame" x="47" y="150" width="262" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="Last Name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4Sn-pX-Tso">
+                                <rect key="frame" x="48" y="209" width="82" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="I2k-1O-eNg">
+                                <rect key="frame" x="47" y="238" width="262" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="Date of Birth" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="o67-ld-kOk">
+                                <rect key="frame" x="48" y="296" width="124" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <datePicker contentMode="scaleToFill" contentHorizontalAlignment="fill" contentVerticalAlignment="center" datePickerMode="date" style="wheels" translatesAutoresizingMaskIntoConstraints="NO" id="Svc-9B-uZh">
+                                <rect key="frame" x="41" y="339" width="311" height="220"/>
+                                <rect key="contentStretch" x="1" y="0.0" width="1" height="1"/>
+                            </datePicker>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="b7D-CO-GTy"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="I2k-1O-eNg" firstAttribute="top" secondItem="4Sn-pX-Tso" secondAttribute="bottom" constant="8" id="0hy-Zh-1z9"/>
+                            <constraint firstItem="M81-x4-PCO" firstAttribute="top" secondItem="myF-qJ-XdB" secondAttribute="bottom" constant="8" id="5wB-qm-isO"/>
+                            <constraint firstItem="GZV-Oa-dUe" firstAttribute="leading" secondItem="b7D-CO-GTy" secondAttribute="leading" constant="147" id="9MP-RV-JIc"/>
+                            <constraint firstItem="myF-qJ-XdB" firstAttribute="top" secondItem="b7D-CO-GTy" secondAttribute="top" constant="65" id="9S9-Pm-tvg"/>
+                            <constraint firstItem="b7D-CO-GTy" firstAttribute="trailing" secondItem="o67-ld-kOk" secondAttribute="trailing" constant="221" id="FQh-4H-xuW"/>
+                            <constraint firstItem="myF-qJ-XdB" firstAttribute="leading" secondItem="M81-x4-PCO" secondAttribute="leading" id="L5a-cZ-dIX"/>
+                            <constraint firstItem="Svc-9B-uZh" firstAttribute="top" secondItem="o67-ld-kOk" secondAttribute="bottom" constant="22" id="Tn7-RJ-n4p"/>
+                            <constraint firstItem="M81-x4-PCO" firstAttribute="leading" secondItem="I2k-1O-eNg" secondAttribute="leading" id="Ukx-3b-3ul"/>
+                            <constraint firstItem="myF-qJ-XdB" firstAttribute="leading" secondItem="b7D-CO-GTy" secondAttribute="leading" constant="47" id="cjJ-6B-4f0"/>
+                            <constraint firstItem="4Sn-pX-Tso" firstAttribute="leading" secondItem="o67-ld-kOk" secondAttribute="leading" id="eoM-fO-WGZ"/>
+                            <constraint firstItem="b7D-CO-GTy" firstAttribute="trailing" secondItem="M81-x4-PCO" secondAttribute="trailing" constant="84" id="g8i-D5-qM3"/>
+                            <constraint firstItem="myF-qJ-XdB" firstAttribute="trailing" secondItem="4Sn-pX-Tso" secondAttribute="trailing" id="hTx-cX-dA9"/>
+                            <constraint firstItem="o67-ld-kOk" firstAttribute="top" secondItem="I2k-1O-eNg" secondAttribute="bottom" constant="24" id="ifZ-CP-9OG"/>
+                            <constraint firstItem="GZV-Oa-dUe" firstAttribute="top" secondItem="b7D-CO-GTy" secondAttribute="top" id="ke6-x4-dr6"/>
+                            <constraint firstItem="M81-x4-PCO" firstAttribute="trailing" secondItem="I2k-1O-eNg" secondAttribute="trailing" id="kiz-W9-51f"/>
+                            <constraint firstItem="Svc-9B-uZh" firstAttribute="leading" secondItem="b7D-CO-GTy" secondAttribute="leading" constant="41" id="lQz-mQ-thG"/>
+                            <constraint firstItem="4Sn-pX-Tso" firstAttribute="top" secondItem="M81-x4-PCO" secondAttribute="bottom" constant="25" id="mzx-XP-tDp"/>
+                            <constraint firstItem="GZV-Oa-dUe" firstAttribute="centerX" secondItem="Fay-qP-hee" secondAttribute="centerX" id="o1a-Bs-wnZ"/>
+                            <constraint firstItem="myF-qJ-XdB" firstAttribute="centerX" secondItem="4Sn-pX-Tso" secondAttribute="centerX" id="ztu-ss-N4t"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="jae-Af-0nx">
+                        <barButtonItem key="leftBarButtonItem" style="plain" systemItem="cancel" id="dMt-k9-FIN">
+                            <connections>
+                                <action selector="cancelTapped:" destination="FZU-rk-AOz" id="FZa-qN-G5L"/>
+                            </connections>
+                        </barButtonItem>
+                        <barButtonItem key="rightBarButtonItem" style="plain" systemItem="save" id="B8F-GA-jrY">
+                            <connections>
+                                <action selector="saveTapped:" destination="FZU-rk-AOz" id="CjR-uY-doN"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="birthdatePicker" destination="Svc-9B-uZh" id="Sje-B4-3O5"/>
+                        <outlet property="firstNameTextField" destination="M81-x4-PCO" id="lhf-vK-Fjh"/>
+                        <outlet property="lastNameTextField" destination="I2k-1O-eNg" id="FWX-k8-Pyb"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="qjl-LH-ica" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1579.3893129770993" y="3.5211267605633805"/>
+        </scene>
+        <!--Дни -->
+        <scene sceneID="BfA-wN-Aeg">
+            <objects>
+                <navigationController title="Дни " automaticallyAdjustsScrollViewInsets="NO" toolbarHidden="NO" id="0wy-5f-U98" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="PEe-uV-4dm">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <toolbar key="toolbar" opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="wD7-x4-Ehq">
+                        <rect key="frame" x="0.0" y="769" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </toolbar>
+                    <connections>
+                        <segue destination="KNw-IY-QBY" kind="relationship" relationship="rootViewController" id="u93-Lo-FOV"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Yvc-6a-O4f" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1121.3740458015266" y="3.5211267605633805"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="BZV-pZ-OTR">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="R2y-rM-Uwt" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="uEa-mM-3ki">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="56"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="FZU-rk-AOz" kind="relationship" relationship="rootViewController" id="N9l-q9-7f8"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="8oS-Tb-hAc" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="652.67175572519079" y="3.5211267605633805"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
